@@ -18,7 +18,7 @@
   "DomesticDns": "8.8.8.8",
   "Geoipurl": "https://cdn.jsdelivr.net/gh/chocolate4u/Iran-v2ray-rules@release/geoip.dat",
   "Geositeurl": "https://cdn.jsdelivr.net/gh/chocolate4u/Iran-v2ray-rules@release/geosite.dat",
-  "LastUpdated": "1795784500",
+  "LastUpdated": "1795785000",
   "GeoipHash": null,
   "GeositeHash": null,
   "DirectSites": [
@@ -44,12 +44,7 @@
     "domain:deepmind.google",
     "domain:labs.google"
   ],
-  "BlockSites": [
-    "geosite:category-ads-all",
-    "geosite:malware",
-    "geosite:phishing",
-    "geosite:cryptominers"
-  ],
+  "BlockSites": [],
   "DirectIp": [
     "geoip:ir",
     "geoip:private",
@@ -59,10 +54,7 @@
     "geoip:parspack"
   ],
   "ProxyIp": [],
-  "BlockIp": [
-    "geoip:phishing",
-    "geoip:malware"
-  ],
+  "BlockIp": [],
   "DomainStrategy": "IPIfNonMatch",
   "RouteOrder": "block-proxy-direct",
   "UseChunkFiles": false,

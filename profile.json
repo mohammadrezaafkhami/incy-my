@@ -3,14 +3,14 @@
   "Name": "IR-Google",
   "description": "Custom routing profile for Iran",
   "type": "CUSTOM",
-  "GlobalProxy": true,
+  "GlobalProxy": "true",
   "RemoteDNSType": "DoH",
   "RemoteDNSDomain": "https://dns.google/dns-query",
   "RemoteDNSIP": "8.8.8.8",
   "DomesticDNSType": "DoH",
   "DomesticDNSDomain": "https://dns.google/dns-query",
   "DomesticDNSIP": "8.8.8.8",
-  "FakeDNS": false,
+  "FakeDNS": "false",
   "DnsHosts": {
     "dns.google": "8.8.8.8"
   },
@@ -18,12 +18,10 @@
   "DomesticDns": "8.8.8.8",
   "Geoipurl": "https://cdn.jsdelivr.net/gh/chocolate4u/Iran-v2ray-rules@release/geoip.dat",
   "Geositeurl": "https://cdn.jsdelivr.net/gh/chocolate4u/Iran-v2ray-rules@release/geosite.dat",
-  "LastUpdated": "1795785000",
+  "LastUpdated": "1795785500",
   "GeoipHash": null,
   "GeositeHash": null,
-  "DirectSites": [
-    "geosite:category-ir"
-  ],
+  "DirectSites": [],
   "ProxySites": [
     "geosite:google",
     "domain:google.com",
@@ -46,12 +44,7 @@
   ],
   "BlockSites": [],
   "DirectIp": [
-    "geoip:ir",
-    "geoip:private",
-    "geoip:arvancloud",
-    "geoip:derakcloud",
-    "geoip:iranserver",
-    "geoip:parspack"
+    "geoip:private"
   ],
   "ProxyIp": [],
   "BlockIp": [],

@@ -3,14 +3,14 @@
   "Name": "IR-Google",
   "description": "Custom routing profile for Iran",
   "type": "CUSTOM",
-  "GlobalProxy": "true",
-  "RemoteDNSType": "DoH",
-  "RemoteDNSDomain": "https://dns.google/dns-query",
+  "GlobalProxy": true,
+  "RemoteDNSType": "DoU",
+  "RemoteDNSDomain": "",
   "RemoteDNSIP": "8.8.8.8",
-  "DomesticDNSType": "DoH",
-  "DomesticDNSDomain": "https://dns.google/dns-query",
+  "DomesticDNSType": "DoU",
+  "DomesticDNSDomain": "",
   "DomesticDNSIP": "8.8.8.8",
-  "FakeDNS": "false",
+  "FakeDNS": false,
   "DnsHosts": {
     "dns.google": "8.8.8.8"
   },
@@ -18,36 +18,32 @@
   "DomesticDns": "8.8.8.8",
   "Geoipurl": "https://cdn.jsdelivr.net/gh/chocolate4u/Iran-v2ray-rules@release/geoip.dat",
   "Geositeurl": "https://cdn.jsdelivr.net/gh/chocolate4u/Iran-v2ray-rules@release/geosite.dat",
-  "LastUpdated": "1795785500",
+  "LastUpdated": null,
   "GeoipHash": null,
   "GeositeHash": null,
-  "DirectSites": [],
-  "ProxySites": [
-    "geosite:google",
-    "domain:google.com",
-    "domain:googleapis.com",
-    "domain:gstatic.com",
-    "domain:googleusercontent.com",
-    "domain:ggpht.com",
-    "domain:gvt1.com",
-    "domain:gvt2.com",
-    "domain:withgoogle.com",
-    "domain:gemini.google.com",
-    "domain:bard.google.com",
-    "domain:aistudio.google.com",
-    "domain:makersuite.google.com",
-    "domain:notebooklm.google.com",
-    "domain:ai.google.dev",
-    "domain:generativelanguage.googleapis.com",
-    "domain:deepmind.google",
-    "domain:labs.google"
+  "DirectSites": [
+    "geosite:category-ir"
   ],
-  "BlockSites": [],
+  "ProxySites": [],
+  "BlockSites": [
+    "geosite:category-ads-all",
+    "geosite:malware",
+    "geosite:phishing",
+    "geosite:cryptominers"
+  ],
   "DirectIp": [
-    "geoip:private"
+    "geoip:ir",
+    "geoip:private",
+    "geoip:arvancloud",
+    "geoip:derakcloud",
+    "geoip:iranserver",
+    "geoip:parspack"
   ],
   "ProxyIp": [],
-  "BlockIp": [],
+  "BlockIp": [
+    "geoip:phishing",
+    "geoip:malware"
+  ],
   "DomainStrategy": "IPIfNonMatch",
   "RouteOrder": "block-proxy-direct",
   "UseChunkFiles": false,
